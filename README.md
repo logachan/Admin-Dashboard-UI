@@ -35,8 +35,7 @@ Make sure you have Node.js and NPM installed on your machine.
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/your-username/admin-panel.git
-   cd admin-panel
+   git clone https://github.com/logachan/Admin-Dashboard-UI.git
    ```
 
 2. **Install the dependencies:**
